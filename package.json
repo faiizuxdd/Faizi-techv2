@@ -1,0 +1,22 @@
+{
+  "name": "raw-cookies-fb-bot",
+  "version": "1.0.0",
+  "description": "Private multi-user thread dashboard with account-based task ownership",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": [
+    "facebook",
+    "fca",
+    "websocket",
+    "express"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.19.2",
+    "fca-mafiya": "latest",
+    "ws": "^8.18.0"
+  }
+}
